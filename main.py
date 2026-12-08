@@ -7,6 +7,7 @@ SENTENCE = (
     "minting once and leaving."
 )
 
+# Tying each upgrade to repeated daily visits turns a one-off mint into a habit loop, so unfinished badges keep pulling holders back and the active base compounds instead of churning after day one.
 
 def main():
     os.makedirs("/output", exist_ok=True)
